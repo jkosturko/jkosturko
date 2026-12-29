@@ -25,7 +25,7 @@ It catalogs 36 failure modes in AI-orchestrated agent systems. Each one is groun
 - **Probe Inflation.** The observer's probes inflate the health numbers.
 - **Monitoring-Induced Rate Limit Amplification.** The watchdog causes the outage.
 
-Free to use under CC BY 4.0, with a [PDF edition](https://intentgateway.ai/key).
+Free to use under CC BY 4.0, with a [PDF edition](https://jessicakosturko.com/key).
 
 <p align="center">
   <a href="https://github.com/jkosturko/agent-failure-key">
