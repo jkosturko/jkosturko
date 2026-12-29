@@ -38,9 +38,11 @@ Free to use under CC BY 4.0, with a [PDF edition](https://intentgateway.ai/key).
 [**The Command Failed. Why Did the Agent See Success?**](https://boston.aitinkerers.org/talks/rsvp_PWGpygDkOeI)
 AI Tinkerers Boston, December 7, 2026. The full recording, with chapters, is on their page.
 
-## Intent Gateway
+## Work with me
 
-My company, [Intent Gateway](https://intentgateway.ai), makes a platform for building and running AI agents that measures whether each one did what was asked, and catches it when it didn't. The failure key came out of running it. The platform code is private.
+I'm also taking on a small number of agent assessments. If you'd like a second set of eyes on your own agent or workflow, [send me a message](https://jessicakosturko.com).
+
+I built and operate my own agent fleet and the platform I use to evaluate it. It checks whether AI agents did the work they reported. The failure key came out of running it. The platform code is private.
 
 ## Open source
 
