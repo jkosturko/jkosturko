@@ -5,7 +5,7 @@ I build AI agents, research how they fail, and publish it so the field can build
 I led engineering at Google and the New York Times. Now I work on this full time: I run a fleet of AI agents every day, and the failures I publish come from that work.
 
 [![The Failure Key](https://img.shields.io/badge/The_Failure_Key-1f6feb?style=for-the-badge)](https://github.com/jkosturko/agent-failure-key)
-[![Intent Gateway](https://img.shields.io/badge/Intent_Gateway-6e40c9?style=for-the-badge)](https://intentgateway.ai)
+[![Work with me](https://img.shields.io/badge/Work_with_me-6e40c9?style=for-the-badge)](https://jessicakosturko.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/jessicakosturko/)
 
 ## Focus areas
